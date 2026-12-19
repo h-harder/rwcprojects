@@ -1,0 +1,1535 @@
+{
+ "source": "https://webgis.redwoodcity.org/gissvc/api/PlanningProjects",
+ "projects": [
+  {
+   "id": 154,
+   "mapNumber": 35,
+   "name": "150 Charter",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/154_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/154_HR.jpg",
+   "description": [
+    "The proposed project involves the demolition of an existing Mi Rancho Supermarket retail building and construction of a 58-townhome style condominium (for sale) units, including 9 below market rate units."
+   ],
+   "address": "150 Charter Street",
+   "type": "Residential",
+   "status": "Application Deemed Incomplete",
+   "planner": {
+    "email": "egarcia@redwoodcity.org",
+    "name": "Evelyn Garcia",
+    "phone": "650-780-7269"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=154",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=154"
+  },
+  {
+   "id": 153,
+   "mapNumber": 34,
+   "name": "1330 El Camino Real",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/153_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/153_HR.jpg",
+   "description": [
+    "The project proposes to construct an 8-story, 126-unit (including 26 below market rate units) residential development. The project site includes multiple parcels: 1320 – 1330 El Camino Real and 114 Madison Avenue that would be merged to accommodate the project. The project proposes 121 on-site parking spaces and associated site improvements."
+   ],
+   "address": "1330 El Camino Real",
+   "type": "Residential",
+   "status": "Application Deemed Incomplete",
+   "planner": {
+    "email": "egarcia@redwoodcity.org",
+    "name": "Evelyn Garcia",
+    "phone": "650-780-7269"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=153",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=153"
+  },
+  {
+   "id": 152,
+   "mapNumber": 63,
+   "name": "Costco Fuel Facility Expansion",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/152_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/152_HR.jpg",
+   "description": [
+    "The project includes the installation of five new multi-product dispensers (MPD) and a 5,327 square feet addition to the existing canopy to extend coverage to the new MPDs. One MPD would be added to each existing lane (total of 5 lanes) which will result in a total of 30 fuel pumps (increase of 10 pumps). The project also includes modifications to existing signage."
+   ],
+   "address": "2300 Middlefield Road",
+   "type": "Commercial",
+   "status": "Application Deemed Incomplete",
+   "planner": {
+    "email": "jdotson@redwoodcity.org",
+    "name": "James Dotson",
+    "phone": "650-780-7392"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=152",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=152"
+  },
+  {
+   "id": 151,
+   "mapNumber": 33,
+   "name": "Island Parkway Project",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/151_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/151_HR.jpg",
+   "description": [
+    "A SB330 preliminary application for a project that consists of 400 residential units in both the City of Redwood City and Belmont. Within Redwood City’s jurisdiction, the proposal is to construct 64 three-story townhome units on a 3.08-acre parcel zoned Commercial Park (CP) located at 501 Island Parkway, Redwood City (APN: 095-040-120). The proposal would use SB6, AB130, and State Density Bonus Law for the project."
+   ],
+   "address": "501 Island Parkway",
+   "type": "Residential",
+   "status": "Preliminary Application",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=151",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=151"
+  },
+  {
+   "id": 150,
+   "mapNumber": 62,
+   "name": "Stanford Medicine Cancer Center",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/150_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/150_HR.jpg",
+   "description": [
+    "Proposed Stanford Medicine Cancer Center and associated amendments to the 2013 Stanford Precise Plan and the City’s General Plan . Proposal includes an inpatient cancer hospital, an academic research building, a clinical and outpatient building, infrastructure facilities, and parking structures. The proposed modifications would be on Blocks C,D,E, F ,& G of the precise plan.",
+    "In addition to the 1,518,000 total entitled floor area approved under the current Precise Plan, the updated project would provide additional development capacity enabling the following uses and facilities:",
+    "Up to 1,089,000 million square feet for the hospital building (up to 10 stories and 175') Up to 305,000 square feet for research facilities (up to 10 stories and 175') Up to 290,000 square feet for a clinic building (up to 10 stories and 175') Conversion of up to 35,000 square feet of previously approved non-clinical space to clinical uses Up to 45,000 square feet for a new Central Energy Hub (up to 2 stories and 50') And up to 8,000 square feet for an amenity building (up to 2 stories and 45') In total, the updated project would add up to 1,167,892 square feet of new development capacity within the Precise Plan Area."
+   ],
+   "address": "550/575/585 Broadway, 1201 Douglas Ave.",
+   "type": "Commercial",
+   "status": "Planning Application Submittal",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=150",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=150"
+  },
+  {
+   "id": 149,
+   "mapNumber": 61,
+   "name": "Raising Cane's",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/149_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/149_HR.jpg",
+   "description": [
+    "The project is for a Raising Cane's restaurant. The site is currently developed with an existing Carl’s Jr. The existing building will be retained and updated with façade improvements and a new outdoor dining area. Additional proposed site improvements include parking and utilities upgrades, relocation of the trash enclosure, and accessible pathways."
+   ],
+   "address": "1001 Veterans Boulevard",
+   "type": "Commercial",
+   "status": "Approved",
+   "planner": {
+    "email": "egarcia@redwoodcity.org",
+    "name": "Evelyn Garcia",
+    "phone": "650-780-7269"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=149",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=149"
+  },
+  {
+   "id": 148,
+   "mapNumber": 60,
+   "name": "505 Penobscot",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/148_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/148_HR.jpg",
+   "description": [
+    "Request to demolish three existing buildings (324,000 total gsf) and construct two new five-story life science/office buildings, up to approximately 594,000 gross square feet (270,000 net new gsf) and two multi-story parking structures, totaling approximately 1,499 structured parking stalls."
+   ],
+   "address": "505 Penobscot",
+   "type": "Commercial",
+   "status": "Application Deemed Incomplete",
+   "planner": {
+    "email": "jacob.garcia@redwoodcity.org",
+    "name": "Jacob Garcia",
+    "phone": "650-780-7278"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=148",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=148"
+  },
+  {
+   "id": 147,
+   "mapNumber": 32,
+   "name": "705 Veterans Boulevard",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/147_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/147_HR.jpg",
+   "description": [
+    "The proposed development at 705 Veterans consists of a five-story, 100% affordable 75 unit (plus 1 manager’s unit) residential project intended to serve residents that are age 55 and older. The project would include a mixture of studios, 1-bedroom, and 2-bedroom units with anticipated affordability levels of 12 extremely-low incompe, 23 very low-income units, and 40 low-income units. The proposed project would also include approximately 6,600 sq. ft. of private open space, and other amenities for outdoor recreational activity, community rooms, and a technology center."
+   ],
+   "address": "705 Veterans Boulevard",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=147",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=147"
+  },
+  {
+   "id": 146,
+   "mapNumber": 31,
+   "name": "910 Marshall",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/146_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/146_HR.jpg",
+   "description": [
+    "An application for a State-licensed senior residential care facility consisting of 222 all market units (188 independent living units, 19 assisted living units, and 15 memory units), 1,210 sq. ft. of retail, and 95 parking spaces on one lot totaling 1.08 acres. The applicant is seeking waivers under the State’s Density Bonus law for height (up to 250 ft. and 21 stories) and several other zoning requirements in the DTPP and General Plan."
+   ],
+   "address": "910 Marshall",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=146",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=146"
+  },
+  {
+   "id": 144,
+   "mapNumber": 30,
+   "name": "Redwood Square",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/144_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/144_HR.jpg",
+   "description": [
+    "An SB 330 application for a residential development consisting of 32 condominium units (5 units allocated for moderate income households). The site layout includes 4 four-story multi-unit structures and 64 parking spaces. The applicant is seeking one concession and two waivers under the State’s Density Bonus law. The property is located within the Mixed-Use Corridor – Streetcar Broadway (MUC-SB) Zoning District."
+   ],
+   "address": "1320 Marshall Street",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "jturner@redwoodcity.org",
+    "name": "Jonathan Turner",
+    "phone": "650-780-7375"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=144",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=144"
+  },
+  {
+   "id": 143,
+   "mapNumber": 29,
+   "name": "920 Shasta/122 Buckeye",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/143_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/143_HR.jpg",
+   "description": [
+    "5-story residential project consisting of 99 deed-restricted affordable units plus 1 manager's unit. This project is connected to the 901 El Camino Real Gatekeeper commericial office project as a required land donation for their community benefits package."
+   ],
+   "address": "920 Shasta",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=143",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=143"
+  },
+  {
+   "id": 142,
+   "mapNumber": 28,
+   "name": "847 Woodside",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/142_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/142_HR.jpg",
+   "description": [
+    "5-story residential project consisting of 71 deed-restricted affordable units plus 1 manager's unit. This project is connected to the 1900 Broadway Gatekeeper commericial office project as a required land donation for their community benefits package."
+   ],
+   "address": "847 Woodside",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=142",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=142"
+  },
+  {
+   "id": 141,
+   "mapNumber": 27,
+   "name": "400 Walnut Street",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/141_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/141_HR.jpg",
+   "description": [
+    "An SB 330 Pre-Application has been be submitted for a development consisting of 112 townhouse residential units (17 units allocated for moderate income households), and 230 parking spaces. The site layout includes 17 three-story multi-unit structures. The applicant is seeking waiver related to garage dimensions under the State’s Density Bonus law. The property is located within the Mixed Use Corridor-Redwood Creek Zoning District and is currently developed with 57,000 s.f. of commercial uses, including a former Sizzler restaurant, Starbucks, and a multi-tenant building."
+   ],
+   "address": "300 - 400 Walnut Street",
+   "type": "Residential",
+   "status": "Preliminary Application",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=141",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=141"
+  },
+  {
+   "id": 140,
+   "mapNumber": 74,
+   "name": "Redwood City YMCA",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/140_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/140_HR.jpg",
+   "description": [
+    "A new two-story, 32 foot tall, 36,353 square foot building. The YMCA would include the following components:",
+    "Health and wellness center with exercise machines, weightlifting machines, and free weights and space to host exercise and stretching classes Aquatic center with an indoor pool and outdoor pool Daycare facility Flexible multi-use room for classes and meetings"
+   ],
+   "address": "1455 Madison Avenue",
+   "type": "Other",
+   "status": "Approved",
+   "planner": {
+    "email": "egarcia@redwoodcity.org",
+    "name": "Evelyn Garcia",
+    "phone": "650-780-7269"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=140",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=140"
+  },
+  {
+   "id": 138,
+   "mapNumber": 26,
+   "name": "112 Vera - Affordable Housing",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/138_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/138_HR.jpg",
+   "description": [
+    "The City has received a streamlined ministerial review application (SB 35/ SB423) for a proposed 100% affordable housing project at 112 Vera Avenue.",
+    "The project will be utilizing the State's Density Bonus for additional building height and additional concessions and waivers from some City development standards. The site would include six parking spaces accessible from the rear alley. The project site is located Downtown within a half-mile from Sequoia Station Caltrain and is not required to provide on-site parking by State law (AB 2097).",
+    "If the project meets City standards, and all the objective design standards (allowing for any",
+    "concessions or waivers under State Density Bonus Law), then the Zoning Administrator must approve the",
+    "project through a ministerial process within 180 days of the formal application submittal to the City. No public hearing is required for this project and a Notice of Official Action would be issued by the Zoning Administrator."
+   ],
+   "address": "112 Vera Avenue",
+   "type": "Residential",
+   "status": "Under Construction",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=138",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=138"
+  },
+  {
+   "id": 137,
+   "mapNumber": 25,
+   "name": "1580 Maple Street - Affordable Housing",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/137_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/137_HR.jpg",
+   "description": [
+    "MidPen Housing has submitted an application for a proposed 100% affordable housing project at 1580 Maple Steet. The proposed development would consist of 82 supportive housing units, offered at very-low (50% AMI) and low-income (80% AMI) affordability levels and 1 manager's units."
+   ],
+   "address": "1580 Maple Street",
+   "type": "Residential",
+   "status": "Planning Application Submittal",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=137",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=137"
+  },
+  {
+   "id": 135,
+   "mapNumber": 24,
+   "name": "1304 Middlefield Road",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/135_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/135_HR.jpg",
+   "description": [
+    "<span style=\"font-size:11.0pt;font-family:\"Calibri\",sans-serif;",
+    "mso-fareast-font-family:Calibri;mso-ansi-language:EN-US;mso-fareast-language:",
+    "EN-US;mso-bidi-language:AR-SA\">A proposed 100% affordable housing project including 94 units of studios, 1-bedroom units, and 2-bedroom units on a 0.7-acre (30,415 sq. ft.) site. The residential units would be offered at the 'Low' affordability level. There will also be a community room with kitchen, computer lab, flex/multi-use/wellness spaces, outdoor gathering areas with a community garden and offices for property management and on-site resident services. The application utilized the State regulations under Senate Bill 35 for a streamlined and ministerial review process for affordable housing."
+   ],
+   "address": "1304 Middlefield Road",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "egarcia@redwoodcity.org",
+    "name": "Evelyn Garcia",
+    "phone": "650-780-7269"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=135",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=135"
+  },
+  {
+   "id": 134,
+   "mapNumber": 59,
+   "name": "10 Twin Dolphin",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/134_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/134_HR.jpg",
+   "description": [
+    "Application for a proposed demolition of an existing office building and construction of two Research & Development buildings totaling 331,300 square feet. A surface parking lot would support parking for the building. Site improvements include landscaped areas."
+   ],
+   "address": "10 Twin Dolphin Drive",
+   "type": "Commercial",
+   "status": "Application Deemed Incomplete",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=134",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=134"
+  },
+  {
+   "id": 133,
+   "mapNumber": 58,
+   "name": "1 Twin Dolphin Drive",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/133_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/133_HR.jpg",
+   "description": [
+    "Development of a five-story life-sciences building with a maximum building height of 87 ft. This building will include approximately 197,520 sq. ft. of office and research/development uses. The project would have a total of 456 parking spaces for the use of the 1 Twin Dolphin project including podium parking, surface parking, tandem parking, and valet (700 total parking spaces including the 244 spaces combined for the 100 Marine Parkway site and use)."
+   ],
+   "address": "1 Twin Dolphin Drive",
+   "type": "Commercial",
+   "status": "Approved",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=133",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=133"
+  },
+  {
+   "id": 124,
+   "mapNumber": 23,
+   "name": "590 Veterans Blvd and 91 Winslow St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/124_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/124_HR.jpg",
+   "description": [
+    "Application for the construction of a 6 story, 95-unit multi-family development. The project includes 10 below market rate units at the very low income level. The project includes 150 parking spaces located on the first and second levels and 32 bicycle spaces."
+   ],
+   "address": "590 Veterans Blvd and 91 Winslow St",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "egarcia@redwoodcity.org",
+    "name": "Evelyn Garcia",
+    "phone": "650-780-7269"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=124",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=124"
+  },
+  {
+   "id": 123,
+   "mapNumber": 71,
+   "name": "1201 Main Street Mixed Use",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/123_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/123_HR.jpg",
+   "description": [
+    "The project proposes the construction of an 128,343 square foot, 6-story mixed-use building totaling 89’-2’’ in height with 2 levels of below-grade parking. The proposal includes 96,982 sq. ft. of office space and 32 residential rental units. Four of the units would be deed-restricted affordable. The first four floors would contain office, the 5th and 6th levels would be primarily residential with a small office area. Four of the units in the application would be deed restricted as affordable with 1-very low, 2-low, and 1-moderate income levels. All units would be studio or 1-bedroom units. The project used concessions and waivers under State Density Bonus Law and provided community benefits pursuant to the MUT zoning district.",
+    "The project is resubmitted and redesigned under a new application submitted in May of 2024. The previous application (Submitted in October of 2021) was for 103k sq. ft. of office and 28 residential units."
+   ],
+   "address": "1201 Main Street",
+   "type": "Mixed-Use",
+   "status": "Approved",
+   "planner": {
+    "email": "jturner@redwoodcity.org",
+    "name": "Jonathan Turner",
+    "phone": "650-780-7375"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=123",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=123"
+  },
+  {
+   "id": 122,
+   "mapNumber": 70,
+   "name": "1900 Broadway",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/122_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/122_HR.jpg",
+   "description": [
+    "Application for a development project at 1900 Broadway for a 7-story (92 ft.) mixed-use building consisting of 256,200 sq. ft., and over 10,000 sq. ft. of ground floor retail. Project would include two levels of underground parking (538 spaces) and 127 bicycle parking spaces. The Project features a 12,000 sq. ft. of public open space plaza at the corner of Broadway and Main Street, a 1,000 sq. ft community room and 715 sq. ft. public storage room. The project also proposes the donation of land for the construction of off-site affordable housing at 847 Woodside Road totaling 71 deed-restricted affordable units plus 1 manager's unit.",
+    "This project is part of the gatekeeper initiation process and the City Council initiated a General Plan Amendment initiation request on May 24, 2021. Please visit www.redwoodcity.org/gatekeeper for more details."
+   ],
+   "address": "1900 Broadway",
+   "type": "Mixed-Use",
+   "status": "Approved",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=122",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=122"
+  },
+  {
+   "id": 121,
+   "mapNumber": 57,
+   "name": "2966 Bay Road",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/121_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/121_HR.jpg",
+   "description": [
+    "Tentative Parcel Map to merge lots located at 2966 Bay Road, 891 2nd Avenue and a portion of 897 2nd Avenue (APN 054-172-060 and APN 054-172-070 and portion of APN 054-172-180). Architectural Permit application for the construction of a 3-story 30,765 square foot Research and Development/Office building with podium level parking."
+   ],
+   "address": "2966 Bay Road",
+   "type": "Commercial",
+   "status": "Approved",
+   "planner": {
+    "email": "egarcia@redwoodcity.org",
+    "name": "Evelyn Garcia",
+    "phone": "650-780-7269"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=121",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=121"
+  },
+  {
+   "id": 120,
+   "mapNumber": 22,
+   "name": "239 Vera Avenue",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/120_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/120_HR.jpg",
+   "description": [
+    "Architectural Permit, Tentative Map and Condominium Permit to construct a 3-story, five unit residential building applying General Plan Density, and subdivide the lot into five condominium lots."
+   ],
+   "address": "239 Vera Avenue",
+   "type": "Residential",
+   "status": "Under Construction",
+   "planner": {
+    "email": "egarcia@redwoodcity.org",
+    "name": "Evelyn Garcia",
+    "phone": "650-780-7269"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=120",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=120"
+  },
+  {
+   "id": 118,
+   "mapNumber": 21,
+   "name": "Redwood Square",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/118_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/118_HR.jpg",
+   "description": [
+    "Application for an Architectural Permit, Tentative Map, and Condominium Permit to construct a 3-story, 6-unit for sale residential building located at 2336 El Camino Real. The property is zoned Mixed-Use Corridor El Camino Real (MUC-ECR) and it is currently developed with an existing Day Care Center that will remain on the site. 14 parking spaces will be provided for the proposed residential development and 13 parking spaces will be provided for the existing Day Care."
+   ],
+   "address": "2336 El Camino Real",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "jturner@redwoodcity.org",
+    "name": "Jonathan Turner",
+    "phone": "650-780-7375"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=118",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=118"
+  },
+  {
+   "id": 117,
+   "mapNumber": 69,
+   "name": "Bradford / RCSD",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/117_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/117_HR.jpg",
+   "description": [
+    "Gatekeeper initiated application for a mixed-use development including a 165,000 sq. ft. office building and 108 housing units, including 48 deed restricted affordable units located at 750 Bradford Street. The Sobrato Organization is partnering with the Redwood City School District (RCSD) on this proposal in order to provide housing units for RCSD staff, ."
+   ],
+   "address": "750 Bradford St",
+   "type": "Mixed-Use",
+   "status": "Application Deemed Complete",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=117",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=117"
+  },
+  {
+   "id": 113,
+   "mapNumber": 56,
+   "name": "Redwood Life",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/113_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/113_HR.jpg",
+   "description": [
+    "Application to redevelop an approximately 84-acre site between Belmont Slough and Marine Parkway that currently consists of an approximately 970,000 square foot, 20-building office park to create a 2.73 million square foot life sciences office campus (1.76 million s.f. net new R&D space) with 12 buildings across five reconfigured parcels. In addition, the project includes a 102,620 sq. ft. Hotel (104 Rooms) and an approximately 20,000 s.f. community amenity center. The project also includes 42.4 acres of open space throughout the project site, including 38.7 acres of privately owned, publicly-accessible open space. The site would be redeveloped in seven phases. The project requests creation of a new precise plan to supersede the existing Westport Specific Plan.",
+    "The project site is currently developed with the Redwood LIFE office park, which consists of 20, two-story buildings, totaling 967,680 square feet of research and development (R&D), office, and life science uses. In the early 1900s, the site was dredged and used as pastureland until it was converted into the Westport Landfill in the mid-1900s. The landfill ceased operation in 1970, and the existing buildings on-site were constructed in the late 1990s. The project site is designated Commercial – Office Professional/Technology in the City’s General Plan and is also subject to the Westport Specific Plan. The project site is zoned Commercial Park.",
+    "The project would result in the repeal of the existing Westport Specific Plan and the adoption of the new Precise Plan to replace it. A precise plan controls development on the Project site, and delineates uses, relationships to other areas, intensity of use, circulation, design criteria, procedures for development review and special conditions. The project is consistent with the property’s General Plan land use designation. However, in order to establish the new Precise Plan, the property would be rezoned to Precise Plan zoning.",
+    "Buildout of the Precise Plan would result in the demolition of the 20 existing life science buildings and associated surface parking, and construction and operation of 11 life science buildings totaling approximately 2.741 million square feet, with an approximately 20,000 square-foot community amenity center within one of the life science buildings, an approximately 1,000 square-foot police substation within one of the life science buildings, a 104-room hotel (102,620 square feet), and four parking garages. In total, 2,863,900 square feet of life science, hotel, and amenity center space would be developed (for a net increase of 1.896 million square feet), with an additional 1,429,220 square feet of parking garages. The life science buildings would range from five- to six-stories tall with a maximum roof height of 100 feet (120 feet to the top of the mechanical equipment screening). The hotel would be five-stories tall, with a maximum roof height of 85 feet (95 feet to the top of the mechanical equipment screening. The parking garages would be five- to eight-stories tall, with a maximum height of 77 feet. The project proposes a total of approximately 50.4-acres of open space throughout the project site, including 46.7-acres of privately owned, publicly accessible (POPA) open space. The project also includes sea level rise improvements along Belmont Slough, on- and off-site utility improvements, and on- and off-site right-of-way improvements. The project would be built over the course of 25 years and in eight phases.",
+    "The project site is not included on any of the lists of hazardous materials sites compiled pursuant to Government Code Section 65962.5, also known as the Cortese list. However, the previous Westport Landfill includes a recognized environmental condition (REC), because of groundwater and leachate contamination and methane gas intrusion.",
+    "Please reference the project website for the latest information:",
+    "Redwood Life Precise Plan and Project Website"
+   ],
+   "address": "800 - 3400 Bridge Parkway",
+   "type": "Commercial",
+   "status": "Design & Environmental Review",
+   "planner": {
+    "email": "mnetto@redwoodcity.org",
+    "name": "Margaret Netto",
+    "phone": "650-780-5939"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=113",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=113"
+  },
+  {
+   "id": 112,
+   "mapNumber": 68,
+   "name": "901 El Camino Real",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/112_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/112_HR.jpg",
+   "description": [
+    "An application for a six-story 305,225 sq. ft. office, 6,457 sq. ft. teen center, and open space (Chrysanthemum Plaza) at 901 El Camino Real. The project also includes 513 below grade parking spaces. As part of the proposed community benefits, the project also includes 99 affordable housing units and 1 manager's unit at 920 Shasta /122 Buckeye Street .",
+    "This is an amended Gatekeeper project re-initiated by the City Council on September 13, 2021 ."
+   ],
+   "address": "901 El Camino Real",
+   "type": "Mixed-Use",
+   "status": "Approved",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=112",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=112"
+  },
+  {
+   "id": 111,
+   "mapNumber": 20,
+   "name": "955 Woodside Townhomes",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/111_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/111_HR.jpg",
+   "description": [
+    "Demolish existing Animal Hospital. Add 8 new 3-story, 3 bedroom, for-sale townhome-style condos, with common private driveway. Application is for an Architectural Permit, Condominium Permit, Planned Development Permit, and Tentative Map."
+   ],
+   "address": "955 Woodside Road",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "jdotson@redwoodcity.org",
+    "name": "James Dotson",
+    "phone": "650-780-7392"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=111",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=111"
+  },
+  {
+   "id": 109,
+   "mapNumber": 67,
+   "name": "2300 Broadway/609 Price",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/109_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/109_HR.jpg",
+   "description": [
+    "Gatekeeper initiated application for 179,807 sq. ft. office, 12,805 sq. ft. retail space, and 5,000 sq. ft. of open space (‘Redwood Grove’) on the corner of Broadway and Hamilton. In addition to the onsite open space, the project requests utilizing a portion of Hamilton Street adjacent to the subject property, and Courthouse Square, to create a 15,000 sq. ft. plaza. The application also includes 98 off-site below market rate units at 609 Price Street, very low (38), low (58) and 2 units for onsite property management staff."
+   ],
+   "address": "2300 Broadway",
+   "type": "Mixed-Use",
+   "status": "Application Deemed Incomplete",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=109",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=109"
+  },
+  {
+   "id": 108,
+   "mapNumber": 55,
+   "name": "Hotel Sequoia",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/108_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/108_HR.jpg",
+   "description": [
+    "Application for a rehabilitation and addition to the Sequoia Hotel. The proposal includes the restoration of its building façade and to its original boutique hotel use. The project includes three additional stories of guest rooms and a rooftop level bar to the existing three-story building. The building will include 82 hotel rooms, ground floor retail and restaurant space, rooftop bar, and basement amenities. As a designated historic resource, the project is to be reviewed to meet the Secretary of Interior Standards. Associated permits requested include a Use Permit, Downtown Planned Community Permit, Historic Preservation Ordinance Permit, and Historic Resource Review."
+   ],
+   "address": "800 Main Street",
+   "type": "Commercial",
+   "status": "Approved",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=108",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=108"
+  },
+  {
+   "id": 107,
+   "mapNumber": 19,
+   "name": "77 Birch Townhomes",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/107_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/107_HR.jpg",
+   "description": [
+    "Residential development to construct two new 4-story buildings consisting of 9 condominium units, resulting in a total floor area of 26,267 square feet. The project includes nine 2-car garages for a total of 18 covered parking spaces accessed by a single shared driveway aisle from Birch Street. Additional site features include 2,700 square foot of shared open space and the preservation of a mature 46” Coastal Redwood tree, located in the eastern (rear right-side) corner of the property. The property is located within the Multi-Family - High Density - Office (R-5-O) Zoning District.",
+    "Application Numbers: Architectural Permit (AP2020-046), Condominium Permit (CP2020-002), Planned Development Permit (PD2020-002), Tentative Map (TM2020-005)."
+   ],
+   "address": "77 Birch",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "chochleutner@redwoodcity.org",
+    "name": "Connor Hochleutner",
+    "phone": "650-780-7675"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=107",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=107"
+  },
+  {
+   "id": 105,
+   "mapNumber": 54,
+   "name": "Stanford Precise Plan Block C",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/105_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/105_HR.jpg",
+   "description": [
+    "Phase II of the Stanford in Redwood City office campus. Development of Block C consists of 250,000 sq.ft. commercial office space (two five- story 125 , 000 sq.ft. buildings), 4,000 sq.ft. one-story amenity building and 1,063 parking spaces within a six level parking structure.",
+    "With the development application for Block E concurrently under review, approximately 323,000 sq.ft. of development area remains available for Block D within the Stanford Precise Plan. Block D is not proposed at this time."
+   ],
+   "address": "505 Broadway",
+   "type": "Commercial",
+   "status": "Approved",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=105",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=105"
+  },
+  {
+   "id": 103,
+   "mapNumber": 53,
+   "name": "Stanford Precise Plan Block E",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/103_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/103_HR.jpg",
+   "description": [
+    "Stanford Health Care propose to demolish the existing building and develop a 265,000 square foot medical office building and 928 parking spaces comprised from a two level freestanding parking structure and surface parking.",
+    "With the development application for Block C concurrently under review, approximately 323,000 square feet of additional development area remains available for Block D within the Stanford Precise Plan. Block D is not proposed at this time."
+   ],
+   "address": "440, 500 & 510 Broadway",
+   "type": "Commercial",
+   "status": "Under Construction",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=103",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=103"
+  },
+  {
+   "id": 102,
+   "mapNumber": 18,
+   "name": "Townhomes at 505 E. Bayshore",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/102_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/102_HR.jpg",
+   "description": [
+    "Gatekeeper initiated development of 56 townhome units (for sale), including 8 affordable units at the moderate income level (for sale), located at 505 E. Bayshore Road.",
+    "This entitlement has been extended until December 26, 2027."
+   ],
+   "address": "505 East Bayshore",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=102",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=102"
+  },
+  {
+   "id": 101,
+   "mapNumber": 52,
+   "name": "690 Veterans Hotel",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/101_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/101_HR.jpg",
+   "description": [
+    "Develop a 4-story, 91 unit hotel. Proposed square footage is approximately 53,670 square feet, with 71 parking spaces that would be on the ground floor with utilizing a stacker system and valet."
+   ],
+   "address": "690 Veterans",
+   "type": "Commercial",
+   "status": "Under Construction",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=101",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=101"
+  },
+  {
+   "id": 97,
+   "mapNumber": 17,
+   "name": "Vera Avenue Townhomes",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/97_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/97_HR.jpg",
+   "description": [
+    "Ten three-story townhouses with access from Adams Street in the R-4 Zoning District. This application requires an Architectural Permit, Condominium Permit, Planned Development Permit and Tentative Map. Two covered spaces are provided for each unit. The existing structures on the lot would be demolished."
+   ],
+   "address": "211 - 217 Vera Ave",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=97",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=97"
+  },
+  {
+   "id": 96,
+   "mapNumber": 51,
+   "name": "240 Twin Dolphin - Office",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/96_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/96_HR.jpg",
+   "description": [
+    "Demolition of existing office complex and construction of new office building and parking garage.",
+    "Office 5-story (89 ft) 202,010 sq ft Parking Garage 5-Level (43 ft) 690 parking spaces Creek Trail Access improvements"
+   ],
+   "address": "240 Twin Dolphin Dr",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=96",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=96"
+  },
+  {
+   "id": 95,
+   "mapNumber": 50,
+   "name": "610 Walnut St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/95_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/95_HR.jpg",
+   "description": [
+    "Development of a new 65,080 square foot, six story office building with 132 parking spaces. The project is located within the Downtown Medical Campus (Kaiser) Precise Plan."
+   ],
+   "address": "610 Walnut St",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=95",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=95"
+  },
+  {
+   "id": 93,
+   "mapNumber": 16,
+   "name": "120 El Camino Real",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/93_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/93_HR.jpg",
+   "description": [
+    "Application for an Architectural Permit, Tentative Parcel Map, Planned Development Permit, and Condominium Permit to construct 12 for-sale townhome condominiums in the Mixed-Use Neighborhood (MUN) Zoning District. 3-story townhomes would contain 2 covered parking spaces each for a total of 24 parking spaces for the site.",
+    "The commercial retail building on the lot (Mountain Mike's) would be demolished."
+   ],
+   "address": "120 El Camino Real",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=93",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=93"
+  },
+  {
+   "id": 92,
+   "mapNumber": 15,
+   "name": "31 Center St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/92_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/92_HR.jpg",
+   "description": [
+    "Application for an Architectural Permit, Tentative Parcel Map, and Condominium Permit to construct seven for-sale 3-story townhomes in the Mixed-Use Corridor El Camino Real Zoning District. Two covered spaces are provided for each unit.",
+    "The existing single-family home on the lot would be demolished."
+   ],
+   "address": "31 Center St",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=92",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=92"
+  },
+  {
+   "id": 91,
+   "mapNumber": 66,
+   "name": "South Main Mixed-Use (re-named Elco Yards)",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/91_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/91_HR.jpg",
+   "description": [
+    "Mixed-use development on 6 blocks (8.3 acres) with 540 multifamily residential units (including 147 affordable units), 109,347 sq. ft. of office, 420,653 sq. ft. of research & development, 28,841 sq. ft. of retail, and a 8,367 sq. ft. child care facility generally located between El Camino Real, Maple Street, Cedar Street and Main Street, within the Mixed-Use Corridor (MUC-ECR) and Mixed-Use Transitional (MUT) zoning districts. An offsite development at 1304 El Camino Real would provide affordable housing associated with the development, which is within the Downtown Precise Plan (DTPP) area.",
+    "The Final Relocation Plan for the displacement of 4 residential tenants and 3 non-residential tenants was approved by the City Council on November 16, 2020."
+   ],
+   "address": "1601 El Camino Real",
+   "type": "Mixed-Use",
+   "status": "Under Construction",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=91",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=91"
+  },
+  {
+   "id": 90,
+   "mapNumber": 49,
+   "name": "1180 Main St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/90_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/90_HR.jpg",
+   "description": [
+    "Architectural Permit, Conditional Use Permit, and Tentative Map to merge two lots and construct a 3-story, 109,375 square foot office building. The project also includes two levels of underground parking for a total of 375 spaces."
+   ],
+   "address": "1180 Main St",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=90",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=90"
+  },
+  {
+   "id": 88,
+   "mapNumber": 14,
+   "name": "California Communities - Harrison Ave",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/88_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/88_HR.jpg",
+   "description": [
+    "Proposed demolition of 7-single-family homes and one-Accessory Dwelling Unit. Construction of 17 new for-sale townhomes at the corner of Harrison Ave and Cleveland St. Each unit would be three-story (38-feet tall) with an attached two-car garage. A total of 39 parking spaces would be provided on-site.",
+    "The site is 31,877 square feet (.73 acres). Project includes a lot combination and condominium map."
+   ],
+   "address": "515 Cleveland St",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=88",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=88"
+  },
+  {
+   "id": 86,
+   "mapNumber": 13,
+   "name": "Leahy Apartments Upgrade",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/86_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/86_HR.jpg",
+   "description": [
+    "Use Permit and Architectural Permit to alter an existing non-conforming 110 apartment unit complex, located at 707 Leahy Street in the Residential, Multi-Family – Medium Density (R-4) Zoning District."
+   ],
+   "address": "707 Leahy St",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=86",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=86"
+  },
+  {
+   "id": 84,
+   "mapNumber": 12,
+   "name": "601 El Camino Real",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/84_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/84_HR.jpg",
+   "description": [
+    "Demolition of an existing 23,825 square-foot automotive dealership (Honda), and construction of 33 for-sale residential units."
+   ],
+   "address": "601 El Camino Real",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "planning@redwoodcity.org",
+    "name": "Not Assigned",
+    "phone": "650-780-7234"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=84",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=84"
+  },
+  {
+   "id": 83,
+   "mapNumber": 48,
+   "name": "929 Main St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/83_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/83_HR.jpg",
+   "description": [
+    "Application for a Downtown Planned Community Permit for a 934 square-foot demolition of a 4,711 square-foot gross/3,281 net square foot addition to an existing historic commercial retail building, located within the Downtown Precise Plan (DTPP) area and Main Street Historic District. The project includes DTPP Guideline deviations, a lot line adjustment, and maintenance and repair of an existing surface parking lot."
+   ],
+   "address": "929 Main St",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=83",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=83"
+  },
+  {
+   "id": 78,
+   "mapNumber": 73,
+   "name": "Sandpiper School",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/78_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/78_HR.jpg",
+   "description": [
+    "The City and the Belmont-Redwood Shores Elementary School District entered into an Agreement to allow a new two-story classroom building on the City property for Sandpiper School to accommodate 180 new students in six to eighth grade. The District will also construct new classrooms on the School property to accommodate 40 new students for a total school increase of 220 students."
+   ],
+   "address": "797 Redwood Shores Pkwy",
+   "type": "School",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=78",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=78"
+  },
+  {
+   "id": 77,
+   "mapNumber": 47,
+   "name": "Kaiser Medical Office Building 2 (MOB2)",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/77_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/77_HR.jpg",
+   "description": [
+    "Application for a Planned Community Permit and Planned Development Permit to construct a new four-story medical office building with three levels of underground parking. The site is located on on the corner of Marshall and Maple within the Downtown Medical Campus Precise Plan area. The project also includes demolition of the old hospital building and the Oak building with associated on-site and off-site improvements."
+   ],
+   "address": "1175 Marshall St (905 Maple Street)",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=77",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=77"
+  },
+  {
+   "id": 76,
+   "mapNumber": 11,
+   "name": "353 Main St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/76_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/76_HR.jpg",
+   "description": [
+    "Multifamily residential building featuring 125 for-rent affordable units with two levels of above-grade parking. The six and seven story building would contain a mix of studios, one-bedroom, and two-bedroom units.",
+    "The Council denied the appeal and upheld the approval. After obtaining approval, the applicant modified the project to make all units affordable, which entailed minor changes to the building amenities, including removal of the swimming pool and dog run. The building design is otherwise per the approved plans."
+   ],
+   "address": "353 Main St",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=76",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=76"
+  },
+  {
+   "id": 74,
+   "mapNumber": 10,
+   "name": "910 Woodside Rd",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/74_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/74_HR.jpg",
+   "description": [
+    "Proposal to merge two parcels into one and to construct a 3-story, 10-unit for-sale condominium residential development. Project was previously approved on January 17, 2017, and permit expired during the building permit review process. Applicant is seeking entitlements to complete building permit review and map recordation process."
+   ],
+   "address": "910 Woodside Rd",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=74",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=74"
+  },
+  {
+   "id": 73,
+   "mapNumber": 9,
+   "name": "707 Bradford St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/73_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/73_HR.jpg",
+   "description": [
+    "Applications for Downtown Planned Community Permit and Tentative Parcel Map to merge 4 parcels and construct a 7-story, 117-unit residential development for senior housing at the very low income affordability level with two parking levels and ~8,000 sq. ft. daycare on the ground floor, located within the Downtown Precise Plan area.",
+    "Applications for the affordable units will not be available until construction of the project is nearly complete. Please contact the applicant directly (see contact information below) for more information about this process."
+   ],
+   "address": "707 Bradford St",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=73",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=73"
+  },
+  {
+   "id": 68,
+   "mapNumber": 46,
+   "name": "W. L. Butler Headquarters",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/68_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/68_HR.jpg",
+   "description": [
+    "Development of a new four-story 23,170 square foot office building with two apartment units at 1629 Main Street for W.L."
+   ],
+   "address": "1629 Main St",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=68",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=68"
+  },
+  {
+   "id": 67,
+   "mapNumber": 65,
+   "name": "Syufy Site",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/67_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/67_HR.jpg",
+   "description": [
+    "Redevelopment of a former movie theater site with a 480 unit multi-family development and 97,101 square foot sport club \"Villa Sport\". The project includes the construction of two five-story multifamily residential buildings (Buildings A and B) with 480 apartment units on the northern portion of the site and a 151,423 square-foot (sf) fitness center (VillaSport Athletic Club) that consists of a 97,101 sf indoor gym and 54,322 sf for outdoor fitness center uses on the southeastern portion of the site. The southwestern portion of the site would be developed with a paved parking area. All existing improvements on the site would be removed to accommodate the development. The project included an Architectural Permit and Conditional Use Permit for the VillaSport."
+   ],
+   "address": "557 E Bayshore Rd",
+   "type": "Mixed-Use",
+   "status": "Under Construction",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=67",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=67"
+  },
+  {
+   "id": 66,
+   "mapNumber": 45,
+   "name": "Hyatt Place Project",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/66_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/66_HR.jpg",
+   "description": [
+    "The Planning Commission approved a four-story hotel with 90 guest rooms at this site in 2017. In 2019, the The Planning Commission again approved a revised project with 112 guest rooms across five stories. Since then, the applicant has submitted an application for a revised project similar to the project approved in 2019 that includes the demolition of the existing two-story hotel, and construction of a new five-story hotel (Holiday Inn Express & Suites), on the corner of Broadway and Beech Street. The hotel as proposed will total 79,498 square feet with 112 full service guest rooms. The hotel will also have a parking garage consisting of 90 on-site parking spaces."
+   ],
+   "address": "1690 Broadway",
+   "type": "Commercial",
+   "status": "Approved",
+   "planner": {
+    "email": "jturner@redwoodcity.org",
+    "name": "Jonathan Turner",
+    "phone": "650-780-7375"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=66",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=66"
+  },
+  {
+   "id": 65,
+   "mapNumber": 8,
+   "name": "Habitat for Humanity",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/65_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/65_HR.jpg",
+   "description": [
+    "Habitat for Humanity, Greater San Francisco, submitted an application for a Tentative Map and Downtown Planned Community Permit to construct a 6-story, 25,000 SF residential building at 612 Jefferson Avenue. The project consists of 20 affordable housing units (5 1-bedroom units, 10 2-bedroom units, and 5 3-bedroom units), and an at-grade parking garage with 15 parking spaces and 8 bike parking spaces. The site is currently undeveloped and is adjacent to three historic resources (620 Jefferson Avenue, 611 Middlefield Road, and 605 Middlefield Road) and an apartment building (690 Bradford Street).",
+    "Applications for the affordable units will not be available until construction of the project is nearly complete."
+   ],
+   "address": "612 Jefferson Ave",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=65",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=65"
+  },
+  {
+   "id": 64,
+   "mapNumber": 44,
+   "name": "Stanford Outpatient Center and Parking Garage",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/64_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/64_HR.jpg",
+   "description": [
+    "<p style=\"margin-top:0in;margin-right:0in;margin-bottom:15.0pt;margin-left:",
+    "0in;line-height:13.95pt\"> Planned Community Permits and a Tentative Parcel Map to construct a three-story, 216,254 square foot garage, and exterior improvements for Pavilion D."
+   ],
+   "address": "420-450 Broadway",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=64",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=64"
+  },
+  {
+   "id": 63,
+   "mapNumber": 7,
+   "name": "1548 Maple Street",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/63_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/63_HR.jpg",
+   "description": [
+    "The 1548 Maple Street project was entitled by the City Council on May 7, 2018 for 131 three-story for-sale townhome residential units with associated parking and amenities. The project site is located along the City's waterfront, within the previously-proposed Inner Harbor Specific Plan (IHSP) area. The proposed project includes a Zoning Map and Text Amendment to create a new zoning district to implement the Mixed Use - Waterfront General Plan land use designation, as well as a Tentative Map, Condominium Permit, Planned Development Permit, Use Permit, Sign Permit and a Project-Level Environmental Impact Report. The proposed project also includes a Bay Trail connection along the waterfront and extension of Blomquist Street from Maple Street to Redwood Creek.",
+    "On May 22, 2023, the City Council adopted an ordinance approving a Third Amendment to the Development Agreement for the 1548 Maple Street project extending the 5-year initial term of the Development Agreement by three years and making minor adjustments to the Bay Trail construction schedule to address public safety issues. More information can be found on the City Council website: www.redwoodcity.org/citycouncil .",
+    "If you are interested in receiving meeting notices and periodic updates for this project, please contact Ryan Kuchenig at rkuchenig@redwoodcity.org"
+   ],
+   "address": "1548 Maple St",
+   "type": "Residential",
+   "status": "Approved",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=63",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=63"
+  },
+  {
+   "id": 62,
+   "mapNumber": 6,
+   "name": "Greystar IV",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/62_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/62_HR.jpg",
+   "description": [
+    "Construction of an 8-story, 350-unit multi-family residential development (including 35 affordable units at the low income level), ~2,900 sq. ft. of ground floor retail, and 3 levels of underground parking located within the Downtown Precise Plan Area.",
+    "Applications for the affordable units will not be available until construction of the project is nearly complete. Please contact the applicant directly (see contact information below) for more information about this process."
+   ],
+   "address": "1409 El Camino Real",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=62",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=62"
+  },
+  {
+   "id": 61,
+   "mapNumber": 64,
+   "name": "Broadway Plaza",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/61_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/61_HR.jpg",
+   "description": [
+    "Replacement of an existing retail strip mall located at 1401 Broadway and office building located at 1055 Broadway with a mixed-use project consisting of appx. 398 market-rate residential units, 120 affordable residential units, 420,000 s.f. of office space, 26,000 s.f. of retail space including a stand-alone CVS pharmacy (at 2111 Bay Road), 10,000 s.f. child care center, public and private open space, and shared underground parking."
+   ],
+   "address": "1401-1501 Broadway and 2111 Bay Road",
+   "type": "Mixed-Use",
+   "status": "Under Construction",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=61",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=61"
+  },
+  {
+   "id": 59,
+   "mapNumber": 5,
+   "name": "849 Veterans Blvd",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/59_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/59_HR.jpg",
+   "description": [
+    "Architectural Permit to construct a new six-story, residential project with an average height of 68 feet located at 849 Veterans Boulevard. The project includes 83 market rate for-rent units and 7 affordable units at the very-low income level on 4 floors and 2 floors of parking. The parking garage contains 142 parking stalls and bicycle storage for 30 bikes. The project site is 50,050 square feet and has frontages on Veterans Boulevard and Main Street.",
+    "All of the affordable units have been leased. For more information, go to the developer's website at: http://www.encoreredwoodcity.com/"
+   ],
+   "address": "849 Veterans Blvd",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=59",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=59"
+  },
+  {
+   "id": 58,
+   "mapNumber": 72,
+   "name": "Oracle Design Tech High School",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/58_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/58_HR.jpg",
+   "description": [
+    "Design Tech High School, in partnership with Oracle Education Foundation, is proposing a new two-story, 64,000 sq. ft. building located on a vacant parcel on the Oracle Campus within the Redwood Shores. The new high school campus would accommodate up to 580 high-school students, faculty, and staff with a 35-space parking lot and 20-space drop-off area. The campus would serve as the permanent location for the high school, which is currently located in Burlingame."
+   ],
+   "address": "275 Oracle Pkwy",
+   "type": "School",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=58",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=58"
+  },
+  {
+   "id": 56,
+   "mapNumber": 43,
+   "name": "851 Main St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/56_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/56_HR.jpg",
+   "description": [
+    "Construction of a 4-story mixed-use building with 78,832 SF of office and 6,900 SF of retail on contiguous parcels located at 847-851 Main Street, 855-857 Main Street and 852-860 Walnut Street. Two levels of underground parking with access along Walnut Street and valet-parking for 246 vehicles are also provided.",
+    "The project exceeds the maximum allowable office development cap in Downtown Redwood City, which required an amendment to the City's General Plan and Downtown Precise Plan (DTPP). The project also proposed to construct new walls around portions of exterior walls of a historic resource at 847-851 Main Street, which required consideration as to whether the proposed project meets the DTPP's requirement that at least 75 percent of the historic exterior walls be retained. Certification of a Supplemental Environmental Impact Report and approval of a Downtown Planned Community Permit, Tentative Map and Use Permit was made.",
+    "The Applicant is providing a Community Benefits package, which includes donations to the City's Affordable Housing Fund, the City's Parks and Arts Foundation, Redwood City Schools and/or Spanish Immersion Program, the Sheriff's Athletic League, and public art."
+   ],
+   "address": "851 Main St",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=56",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=56"
+  },
+  {
+   "id": 54,
+   "mapNumber": 4,
+   "name": "Greystar III",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/54_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/54_HR.jpg",
+   "description": [
+    "Construction of an 8-level, 137-unit multi-family residential development entailing one level of underground parking, 1 level of above ground parking, and 6 levels of for-rent apartments, located within the Downtown Precise Plan Area."
+   ],
+   "address": "1305 El Camino Real",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=54",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=54"
+  },
+  {
+   "id": 53,
+   "mapNumber": 42,
+   "name": "Harbor View",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/53_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/53_HR.jpg",
+   "description": [
+    "The Project is a high tech office campus with four 7-story office buildings, one 4-story and one 6-story parking structure, and a two-story employee amenities building. A future proposal for the site would include an ice rink. The overall Project concept is an office campus centered with an approximately four-acre green space with a series of landscaped spaces that comprise approximately 38 percent of the Project site. The central green space connects all the Project buildings with a landscaped promenade. The Project also includes 10% of the site reserved for public access with perimeter landscaped pedestrian and bicycle pathways and seating areas.",
+    "The Project will develop 765,000 square feet (sq.ft.) of commercial office use, in addition to 35,000 square feet of amenities use. The Project has a 0.69 FAR (The three proposed office buildings are each approximately 286,000 sq.ft. in floor area and 100 feet tall (plus mechanical equipment screen). The amenities building would be one-story and approximately 35,000 sq.ft. The development maintains up to 2,591 on-site parking spaces. The Project would implement a Transportation Demand Management Program (TDM) to reduce vehicle trips by 30% through incentives for utilization of public transportation, funding of a last mile commuter shuttle and on-site amenities to encourage carpooling and bicycling.",
+    "The project included a General Plan and Zoning Map Amendment to change the General Plan land use designation from Industrial-Light (LI) and Industrial-Port Related (IP) to Commercial Office Professional/Technology (CP) and change the Zoning Map district from Industrial Restricted (IR) and General Industrial (GI) to Commercial Park (CP)."
+   ],
+   "address": "320-350 Blomquist St",
+   "type": "Commercial",
+   "status": "Approved",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=53",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=53"
+  },
+  {
+   "id": 52,
+   "mapNumber": 3,
+   "name": "Greystar II",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/52_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/52_HR.jpg",
+   "description": [
+    "Greystar Development received approval of a Planned Community Permit and Tentative Parcel Map to construct a new seven-story, Mediterranean-style residential project located at 103 Wilson Street. The entitlement included demolition of all existing structures and merging 7 parcels into one lot. The project contains 175-dwelling units on 7 floors (5 levels of residential over 2 level podium garage) with an average building height of 83 feet. The project site is 1.14 acres and has frontages on Franklin, Wilson, and Jefferson streets. The parking garage contains 202 parking stalls and bicycle storage for 41 bikes."
+   ],
+   "address": "103 Wilson St",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=52",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=52"
+  },
+  {
+   "id": 51,
+   "mapNumber": 41,
+   "name": "815 Hamilton St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/51_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/51_HR.jpg",
+   "description": [
+    "Demolition of an existing surface parking lot at 815 Hamilton St, +/-650 SF of the rear of the Fox Theatre at 2215 Broadway, and an existing 1-story building at 840 Middlefield Rd. Construction of a 5-story, 95-foot tall mixed-use office and retail building totaling 68,614 SF and a 2-level, 88-stall underground parking garage that would connect to the City-owned Jefferson Garage."
+   ],
+   "address": "815 Hamilton St",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=51",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=51"
+  },
+  {
+   "id": 50,
+   "mapNumber": 2,
+   "name": "150 El Camino Real",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/50_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/50_HR.jpg",
+   "description": [
+    "12 for sale townhouse units on 2 vacant lots totaling 19,157 square feet."
+   ],
+   "address": "150 El Camino Real",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=50",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=50"
+  },
+  {
+   "id": 48,
+   "mapNumber": 40,
+   "name": "550 Allerton St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/48_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/48_HR.jpg",
+   "description": [
+    "Replacement of an existing surface parking lot with a new six-story, 69,478 s.f. office building with 150 on-site parking spaces. The parking will be accommodated within two levels of parking, and will be fully valeted."
+   ],
+   "address": "550 Allerton St",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=48",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=48"
+  },
+  {
+   "id": 47,
+   "mapNumber": 39,
+   "name": "Broadway Station RWC",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/47_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/47_HR.jpg",
+   "description": [
+    "Lane Partners, LLC proposes to demolish an existing 25,560 square-foot commercial building and construct a new neoclassical 70-foot tall, 4-story, 93,515 square-foot mixed-use building. As proposed, the building would consist of 58,600 square feet of two levels of subterranean parking with 197 on-site parking stalls (47 of which are stacked valet spaces that would not count toward the required parking), where 281 stalls are required; however the applicant is requesting to pay a parking in-lieu fee for 131 parking stalls. As proposed, the first two floors of the building would consist of 26,883 square feet of commercial retail space, and the second through the fourth floors would consist of 66,786 square feet of office.",
+    "The project was approved by the Zoning Administrator on February 17, 2016. The Zoning Administrator action was appealed on March 2, 2016. The appeal will be heard by the Planning Commission on April 19, 2016.",
+    "On April 19, 2016, the Planning Commission denied the appeal and approved the project."
+   ],
+   "address": "2075 Broadway",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "arojas@redwoodcity.org",
+    "name": "Apollo Rojas",
+    "phone": "650-780-7365"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=47",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=47"
+  },
+  {
+   "id": 46,
+   "mapNumber": 38,
+   "name": "601 Marshall St",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/46_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/46_HR.jpg",
+   "description": [
+    "Replacement of 12,821 s.f. of existing, older commercial buildings and private surface parking with a new 8-story, 105’ tall, 124,220 s.f. office building and 255 on-site share public parking spaces."
+   ],
+   "address": "601 Marshall St",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=46",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=46"
+  },
+  {
+   "id": 43,
+   "mapNumber": 37,
+   "name": "One Marina Hotel",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/43_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/43_HR.jpg",
+   "description": [
+    "5-story hotel with 177 rooms and an internal 2-level garage. The project is located within the Peninsula Park Precise Plan area."
+   ],
+   "address": "600 Bair Island Rd",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "lchan@redwoodcity.org",
+    "name": "Lindy Chan",
+    "phone": "650-780-7237"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=43",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=43"
+  },
+  {
+   "id": 37,
+   "mapNumber": 1,
+   "name": "Blu Harbor/Pete's Harbor",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/37_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/37_HR.jpg",
+   "description": [
+    "RWC Harbor Communities, LLC received approval to develop a 402 unit multi-family residential project, including a 45-65 slip commercial marina, and associated parking and amenities at 1 Uccelli Boulevard."
+   ],
+   "address": "1 Uccelli Blvd",
+   "type": "Residential",
+   "status": "Built",
+   "planner": {
+    "email": "wchui@redwoodcity.org",
+    "name": "William Chui",
+    "phone": "650-780-5916"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=37",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=37"
+  },
+  {
+   "id": 12,
+   "mapNumber": 36,
+   "name": "Stanford in Redwood City (Phase 1)",
+   "thumb": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/12_240.jpg",
+   "image": "https://webgis.redwoodcity.org/community/documents/projects/phed/tn/12_HR.jpg",
+   "description": [
+    "To build four office buildings totaling 570,000 sq. ft., a 1,057 space parking structure, a fitness center and child care facility and related supporting facilities and 2.4 acres of publicly-accessible open space.",
+    "The project also makes improvements to Broadway, including",
+    "New traffic signals at the Broadway/Charter Street intersection and the Broadway/Douglas Avenue intersections. These signals will significantly improve traffic flow on and across Broadway as compared to the existing all-way stop signs.",
+    "New bike lanes on both sides of Broadway between Charter Street and 2nd Avenue to clearly separate bike travel from vehicular travel. Creation of a center turn lane the length of Broadway, improving traffic flow. Removal of some on-street parking around Broadway’s intersections with Charter Street and Douglas Avenue. Parking removal is shown on this map . The number of spaces removed is the minimum necessary to allow for vehicular turn pockets at the intersections. Maintenance of a loading zone on Broadway for Summit Preparatory Academy. Two additional development applications for Block C & E of the",
+    "Stanford office campus are currently under review. For more information",
+    "regarding these proposals, please reference the individual development project",
+    "pages for these blocks. Up to approximately 323,000 sq.ft. of additional",
+    "development area remains available for Block D which has not been proposed at",
+    "this time."
+   ],
+   "address": "405, 425, 475, 500-585 Broadway and 1228 Douglas Ave.",
+   "type": "Commercial",
+   "status": "Built",
+   "planner": {
+    "email": "rkuchenig@redwoodcity.org",
+    "name": "Ryan Kuchenig",
+    "phone": "650-780-7239"
+   },
+   "moreInfo": "https://www.redwoodcity.org/city-hall/current-projects/development-projects?id=12",
+   "mapLink": "https://webgis.redwoodcity.org/community/?task=pp&pid=12"
+  }
+ ],
+ "updated": "2026-12-19T21:18:59+00:00"
+}
