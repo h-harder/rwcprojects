@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Redwood City Development Projects</title>
+  <meta name="description" content="Browse major development projects in Redwood City, California: proposed, approved, under construction and completed.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d7a4e'/%3E%3Cpath d='M16 6l-7 11h4l-4 7h14l-4-7h4z' fill='white'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://webgis.redwoodcity.org">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#grid">Skip to projects</a>
+
+  <header class="hero">
+    <p class="eyebrow">Redwood City, California</p>
+    <h1>Development Projects</h1>
+    <p class="lede">Major projects in the City’s review process or under construction, from first application to finished building.</p>
+    <dl class="stats" id="stats" aria-label="Projects by stage"></dl>
+  </header>
+
+  <div class="toolbar" id="toolbar">
+    <div class="toolbar-inner">
+      <div class="segmented" role="radiogroup" aria-label="Stage" id="stages"></div>
+      <div class="controls">
+        <label class="search">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.75" fill="none" stroke="currentColor" stroke-width="1.75"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+          <span class="visually-hidden">Search projects</span>
+          <input id="q" type="search" placeholder="Search name, address, planner" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="select">
+          <span class="visually-hidden">Project type</span>
+          <select id="type"><option value="">All types</option></select>
+        </label>
+        <label class="select">
+          <span class="visually-hidden">Sort</span>
+          <select id="sort">
+            <option value="new">Newest first</option>
+            <option value="name">Name</option>
+            <option value="address">Address</option>
+            <option value="stage">Stage</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="grid" id="grid"></ul>
+    <div class="empty" id="empty" hidden>
+      <p class="empty-title">No matching projects</p>
+      <p>Try a different search or stage.</p>
+      <button class="btn" type="button" id="reset">Clear filters</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p id="updated">Loading project data…</p>
+    <p>An unofficial, easier-to-browse view of the City of Redwood City’s <a href="https://www.redwoodcity.org/city-hall/current-projects">development projects list</a>. Project details, photos and planner contacts come from the City and refresh automatically. For official information, use the City’s site or contact the project planner.</p>
+    <p>More views from the City: <a href="https://public.tableau.com/app/profile/angel.saluta/viz/MajorDevelopmentProjectDashboard/MajorDvelopmentDashboard">dashboard</a> · <a href="https://webgis.redwoodcity.org/community/?task=pp">interactive map</a> · <a href="https://www.redwoodcity.org/gatekeeper">Gatekeeper process</a> · <a href="https://redwoodcity.agencycounter.com">permit alerts</a></p>
+  </footer>
+
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-body" id="sheet-body"></div>
+  </dialog>
+
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>
